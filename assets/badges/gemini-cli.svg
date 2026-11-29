@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="28" viewBox="0 0 127 28" role="img" aria-label="Gemini CLI">
+  <title>Gemini CLI</title>
+  <defs>
+    <linearGradient id="gemini-cli-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#207cfe"/>
+      <stop offset="1" stop-color="#7456b5"/>
+    </linearGradient>
+    <linearGradient id="gemini-cli-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gemini-cli-clip"><rect width="127" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#gemini-cli-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/>
+    <rect x="34" width="93" height="28" fill="url(#gemini-cli-g)"/>
+    <rect x="34" width="93" height="14" fill="url(#gemini-cli-shine)"/>
+    <rect x="34" width="1" height="28" fill="#7456b5" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="126" height="27" rx="5.5" fill="none" stroke="#7456b5" stroke-opacity=".55"/>
+  <!-- icon: lobehub/lobe-icons (geminicli-color), MIT -->
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24"><path d="M0 4.391A4.391 4.391 0 014.391 0h15.217A4.391 4.391 0 0124 4.391v15.217A4.391 4.391 0 0119.608 24H4.391A4.391 4.391 0 010 19.608V4.391z" fill="url(#gemini-cli-lobe-icons-gemini-cli-_R_0_)"/><path clip-rule="evenodd" d="M19.74 1.444a2.816 2.816 0 012.816 2.816v15.48a2.816 2.816 0 01-2.816 2.816H4.26a2.816 2.816 0 01-2.816-2.816V4.26A2.816 2.816 0 014.26 1.444h15.48zM7.236 8.564l7.752 3.728-7.752 3.727v2.802l9.557-4.596v-3.866L7.236 5.763v2.801z" fill="#1E1E2E" fill-rule="evenodd"/><defs><linearGradient gradientUnits="userSpaceOnUse" id="gemini-cli-lobe-icons-gemini-cli-_R_0_" x1="24" x2="0" y1="6.587" y2="16.494"><stop stop-color="#EE4D5D"></stop><stop offset=".328" stop-color="#B381DD"></stop><stop offset=".476" stop-color="#207CFE"></stop></linearGradient></defs></svg>
+  <text x="80.5" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">Gemini CLI</text>
+</svg>
