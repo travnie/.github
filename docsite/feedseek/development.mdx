@@ -42,8 +42,10 @@ uv run --locked feed_generators/validate_feeds.py
 
 ## Quality contract
 
-Every enabled feed should produce non-empty parseable XML and a valid JSON Feed 1.1 sidecar with the same item count. Rich metadata such as authors, images or categories is adaptive, not fabricated merely to satisfy a schema.
+Every enabled feed should produce non-empty parseable XML and a valid Feedseek Model Feed v1 JSON sibling with the same item count. Rich metadata such as authors, images or categories is adaptive, not fabricated merely to satisfy a schema.
 
 <Tip>
   A weather endpoint, changelog and newsroom do not need identical metadata. Preserve what upstream can truthfully provide, normalize it, and avoid inventing the rest.
 </Tip>
+
+See the [schema and current contract](https://github.com/trvny/feedseek/blob/main/docs/model-feeds.md) and [agent access](/feedseek/agent-api). JSON Feed 1.1 is an internal projection, not a second public artifact.

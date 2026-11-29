@@ -1,0 +1,11 @@
+---
+title: "WAM Bridge: Android adapter and finite Share playback"
+sidebarTitle: "Android & Share"
+description: "Discover Android radio and UPnP renderer support, finite Share playback and separate physical validation requirements."
+---
+
+The Android adapter adds automatic discovery, Wi-Fi handoff recovery, native radio and TuneIn browsing, UPnP renderer, widgets and Quick Settings controls. See the [Android guide](https://github.com/travnie/wambridge/tree/main/mobile) and [rolling release](https://github.com/travnie/wambridge/releases/tag/latest).
+
+Finite Share/DLNA playback uses the wambridge-share CLI and foobar2000's Send to WAM (Share) context menu, outside normal PCM output. The CLI has hardware validation; the foobar context menu still needs a physical M5 pass.
+
+Do not conflate transport success, CI, and audible full-track playback. Only the SPK-WAM550 firmware WAM550WWB-3117.1 has been physically validated here. Current reliability and outstanding checks: [Android vNext](https://github.com/travnie/wambridge/blob/main/docs/ANDROID_VNEXT.md), [foobar guide](https://github.com/travnie/wambridge/tree/main/foobar), [documentation index](https://github.com/travnie/wambridge/tree/main/docs).

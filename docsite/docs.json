@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "luma",
   "name": "twojstar",
-  "description": "Documentation for travnie and trvny apps, AI tools, feeds, media, and the shared twojstar workshop.",
+  "description": "Project documentation for travnie and trvny: Android apps, browser tools, feeds, radio, IPTV, plugins and AI infrastructure.",
   "colors": {
     "primary": "#6366f1",
     "light": "#818cf8",
@@ -12,10 +12,35 @@
     "decoration": "gradient"
   },
   "navbar": {
-    "links": []
+    "links": [
+      {
+        "label": "TRAVNY Hub",
+        "href": "https://bartek.lol/"
+      },
+      {
+        "label": "Project atlas",
+        "href": "https://bartek.lol/teksty/githubowa-kraina/"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/travnie"
+      }
+    ]
   },
   "seo": {
-    "indexing": "all"
+    "indexing": "all",
+    "metatags": {
+      "og:site_name": "twojstar docs",
+      "robots": "index, follow, max-image-preview:large"
+    },
+    "organization": {
+      "name": "travnie",
+      "url": "https://bartek.lol/",
+      "sameAs": [
+        "https://github.com/travnie",
+        "https://github.com/trvny"
+      ]
+    }
   },
   "fonts": {
     "body": {
@@ -116,6 +141,12 @@
             ]
           },
           {
+            "group": "Android & Share",
+            "pages": [
+              "wambridge/android-share"
+            ]
+          },
+          {
             "group": "CLI Reference",
             "pages": [
               "wambridge/discovery",
@@ -159,7 +190,8 @@
             "group": "Feedseek",
             "pages": [
               "feedseek/index",
-              "feedseek/development"
+              "feedseek/development",
+              "feedseek/agent-api"
             ]
           }
         ]
@@ -171,6 +203,20 @@
             "group": "TVPI",
             "pages": [
               "tvpi/index"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "TRAVNY Hub",
+        "icon": "globe",
+        "groups": [
+          {
+            "group": "Public services",
+            "pages": [
+              "hub/index",
+              "hub/radio",
+              "hub/reactor"
             ]
           }
         ]
@@ -190,7 +236,10 @@
               "workshop/spacemolt",
               "workshop/loopling",
               "workshop/addons",
-              "workshop/intent-keyboard"
+              "workshop/intent-keyboard",
+              "workshop/gptomek",
+              "workshop/remotely-save",
+              "workshop/wifi-automatic"
             ]
           }
         ]

@@ -1,7 +1,7 @@
 ---
 title: "Feedseek: Better Feeds, Automatically"
 sidebarTitle: "Introduction"
-description: "Feedseek builds, repairs, normalizes, enriches, and republishes RSS/Atom feeds with JSON Feed sidecars and a public reader."
+description: "Feedseek builds, repairs, normalizes, enriches, and republishes RSS/Atom feeds with Model Feed JSON and a public reader."
 ---
 
 Feedseek turns native feeds, public APIs, and selected web pages into stable, enriched feeds that are easier to consume.
@@ -12,7 +12,7 @@ Feedseek turns native feeds, public APIs, and selected web pages into stable, en
   </Card>
 
   <Card title="Dual output" icon="rss">
-    XML feeds ship alongside JSON Feed 1.1 sidecars with matching item counts.
+    XML feeds ship alongside Model Feed v1 JSON siblings with matching item counts.
   </Card>
 
   <Card title="Failure isolation" icon="shield">
@@ -20,7 +20,7 @@ Feedseek turns native feeds, public APIs, and selected web pages into stable, en
   </Card>
 
   <Card title="Public reader" icon="book-open">
-    GitHub Pages exposes the generated feeds, registry, and a lightweight browser reader.
+    The canonical domain serves generated feeds, registry, and browser Reader; GitHub Pages remains the publication origin.
   </Card>
 </CardGroup>
 
@@ -38,6 +38,10 @@ GitHub Pages + reader
 
 Feedseek prefers reliable native RSS/Atom when available, but treats it as upstream material rather than sacred final output. Useful metadata can be repaired or enriched when the source gives enough evidence.
 
-<Card title="Open Feedseek" icon="arrow-up-right-from-square" href="https://trvny.github.io/feedseek/">
+<Card title="Open Feedseek" icon="arrow-up-right-from-square" href="https://rss.bartek.lol/">
   Browse published feeds and the reader.
 </Card>
+
+## Agent and API access
+
+[Agent and API guide](/feedseek/agent-api): compact REST batches, Model Feed history, remote MCP and browser WebMCP. The public [catalog](https://rss.bartek.lol/model-feeds.json) includes every published feed pair; [OPML](https://rss.bartek.lol/subscriptions.opml) curates Reader defaults.

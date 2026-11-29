@@ -8,9 +8,9 @@ The **Bench** family shares one npm workspace but keeps three separate applicati
 
 | Project | Purpose |
 | --- | --- |
-| **Codebench** | QR and barcode studio |
-| **Docbench** | local-first document and PDF studio |
-| **Streambench** | IPTV, radio, HLS, M3U and XMLTV workshop |
+| [**Codebench**](https://codebench.bartek.lol/) | QR and barcode studio |
+| [**Docbench**](https://docbench.bartek.lol/) | local-first document and PDF studio |
+| [**Streambench**](https://streambench.bartek.lol/) | IPTV, radio, HLS, M3U and XMLTV workshop |
 
 ## Develop
 
@@ -25,3 +25,7 @@ Run one project with `npm run check:<name>` or `npm run build:<name>`.
 ## Why one workspace?
 
 Dependency installation, the lockfile, and common CI entry points are shared. The applications still have independent `wrangler.jsonc` files and deployment boundaries, so changing one Bench normally rebuilds only that one. Changes to the shared workspace manifest or lockfile intentionally affect all three.
+
+## Discovery
+
+Each live Bench owns its current capability guide, privacy boundary and agent surface. [Codebench LLM guide](https://codebench.bartek.lol/llms-full.txt), [Docbench LLM guide](https://docbench.bartek.lol/llms-full.txt), [Streambench LLM guide](https://streambench.bartek.lol/llms-full.txt). Shared [Lab About](https://bartek.lol/lab/about/) covers source links and data handling. No arbitrary local-file upload; WebMCP operates on visible app state where supported.
