@@ -11,7 +11,7 @@ The shared workshop hosts multiple plugins. The **rolling Latest** release conta
 | Paint.NET ICO | Multi-image ICO import/export for Paint.NET 5.1 and 5.2+ | [ICO](https://github.com/travnie/twojstar/tree/main/addons/paintdotnet/ico) |
 | Paint.NET AI | Local AI Restore, DeJPEG, Denoise, and Smart Transparency effects | [AI effects](https://github.com/travnie/twojstar/tree/main/addons/paintdotnet/ai) |
 | Audacity Auto Declip | Local-first audio restoration VST3, Windows and Linux builds | [Audacity](https://github.com/travnie/twojstar/tree/main/addons/audacity) |
-| Audacity Smart Transition | Experimental context-aware gain matching, alignment, and crossfade around cut/join | [Smart Edit](https://github.com/travnie/twojstar/tree/main/addons/audacity/smart-edit) |
+| Audacity Smart Transition | Experimental context-aware gain matching, alignment, and crossfade around cut/join; not in Latest | [Smart Edit](https://github.com/travnie/twojstar/tree/main/addons/audacity/smart-edit) |
 
 <CardGroup cols={2}>
   <Card title="ICO guide" icon="image" href="/workshop/paintdotnet-ico">
@@ -22,4 +22,4 @@ The shared workshop hosts multiple plugins. The **rolling Latest** release conta
   </Card>
 </CardGroup>
 
-Smart Transparency performs local U2Net-p subject matting with alpha preservation. AI Restore refines at current dimensions; native resize remains the route to larger documents. Smart Transition does not yet provide full automatic timeline editing. Read the [current plugin sources](https://github.com/travnie/twojstar/tree/main/addons) for release and hardware-test limits.
+Smart Transparency performs local U2Net-p subject matting with alpha preservation. AI Restore refines at current dimensions; native resize remains the route to larger documents. Smart Transition is available only as experimental CI artifacts for Windows and Linux, not in Latest. Audacity 4.0.2 host QA found out-of-selection audio changes without repairing the target seam. Do not use on valuable audio or promote to stable until host QA passes. See the [experimental artifacts and host validation](https://github.com/travnie/twojstar/tree/main/addons/audacity/vst3#smart-transition-01-prototype) and [CI runs](https://github.com/travnie/twojstar/actions/workflows/audacity-vst3-ci.yml). It does not yet provide full automatic timeline editing. Read the [current plugin sources](https://github.com/travnie/twojstar/tree/main/addons) for release and hardware-test limits.
