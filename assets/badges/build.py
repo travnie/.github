@@ -2,7 +2,7 @@
 """Build brand badges (icon tile + label) and README snippets.
 
 Icons: @lobehub/icons-static-svg (MIT). Usage:
-  npm pack @lobehub/icons-static-svg && tar xzf lobehub-icons-static-svg-*.tgz
+  npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-*.tgz
   python3 assets/badges/build.py   # from the dir holding package/icons
 Needs Pillow + a bold font for label widths (DejaVu Sans/Verdana; BADGE_FONT to override).
 
@@ -49,7 +49,7 @@ BADGES = [
     ("Infra", "ai-studio", "Google AI Studio", "aistudio", "https://aistudio.google.com/", "#4285f4", "#1a5fd0", {'ink': '#1a73e8'}),
     ("Infra", "google-cloud", "Google Cloud", "googlecloud-color", "https://cloud.google.com/", "#4285f4", "#185abc", {}),
     ("Infra", "meta", "Meta", "meta-color", "https://www.meta.com/", "#0875df", "#0046a8", {}),
-    ("Infra", "nvidia", "NVIDIA", "nvidia-color", "https://www.nvidia.com/", "#76b900", "#487600", {'text': '#122000'}),
+    ("Infra", "nvidia", "NVIDIA", "nvidia-color", "https://www.nvidia.com/", "#76b900", "#a3d335", {'text': '#122000'}),
     ("Infra", "microsoft", "Microsoft", "microsoft-color", "https://www.microsoft.com/", "#0078d4", "#004578", {}),
     ("Infra", "tencent", "Tencent", "tencent-color", "https://www.tencent.com/", "#0052d9", "#00348b", {}),
     ("Infra", "vercel", "Vercel", "vercel", "https://vercel.com/", "#333333", "#000000", {}),
@@ -295,7 +295,7 @@ def readme(rows, live) -> str:
 def main():
     icons = ICONS
     if not icons.is_dir():
-        sys.exit(f"{icons} missing: npm pack @lobehub/icons-static-svg && tar xzf lobehub-icons-static-svg-*.tgz")
+        sys.exit(f"{icons} missing: npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-*.tgz")
     font, scale = load_font()
     for _, slug, label, icon, _, c1, c2, ex in BADGES:
         (HERE / f"{slug}.svg").write_text(badge(slug, label, icon, c1, c2, ex, icons, font, scale))
