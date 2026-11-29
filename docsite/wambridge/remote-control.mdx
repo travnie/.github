@@ -37,9 +37,9 @@ Control behavior depends on the active playback source:
 
 | Source type | Pause/resume | Notes |
 | --- | --- | --- |
-| WAM Bridge URL stream | Pause carries PCM pipeline latency | Stop and skip also carry latency |
+| foobar2000 PCM output | Raw-volume command; paced PCM silence fallback | Stop and skip retain transport lifecycle costs |
 | Native TuneIn | CPM commands via port `55001` | Fast response |
-| DLNA / Share | UIC pause and resume | Protocol-proven but not actively integrated |
+| DLNA / Share | Source-specific controls | Finite Share path available; foobar context-menu integration still needs physical M5 validation |
 
 <Warning>
   Samsung URL playback (WAM Bridge streams) cannot be reliably resumed after a stop. If you stop a WAM Bridge stream, start a new playback session rather than using `--play`.
@@ -56,7 +56,7 @@ With the default `hardware_volume=0`, slider changes stay in the PCM pipeline an
 hardware_volume=1
 ```
 
-On the tested M5 that direct speaker path answers in about one second. Pause, stop, and skip still carry PCM pipeline latency; `hardware_volume=1` only changes volume routing.
+On the tested M5 that direct speaker path answers in about one second. Foobar pause/resume use raw-volume control independently of `hardware_volume`, with paced silence as fallback. Stop and skip still carry transport lifecycle costs; `hardware_volume=1` only changes slider routing.
 
 ## Foobar2000 WAM controls
 
@@ -75,5 +75,5 @@ Playback -> WAM Bridge -> Volume to safe level
 All commands run through a serialized control helper and report completion or errors in the foobar console. `Start sleep timer` uses the `sleep_after_stop` preference as its delay; during active playback it routes through the running PCM helper rather than opening a second control connection.
 
 <Tip>
-  For responsive volume control during active WAM Bridge streaming, prefer `hardware_volume=1`. For pause, stop, and skip latency, the work-in-progress improvement is on the speaker's port `55001` command path rather than further shortening the audio pipeline.
+  For responsive volume control during active WAM Bridge streaming, prefer `hardware_volume=1`. For current pause/resume evidence and pending stop/skip tests, follow the [foobar physical checklist](https://github.com/travnie/wambridge/blob/main/foobar/README.md#physical-m5-checklist).
 </Tip>

@@ -73,7 +73,7 @@ wambridge "D:\Music\track.opus" --device M5 --max-start-volume 3
 
 ## Latency
 
-Pause, stop, and skip carry PCM pipeline latency because they act through the PCM path. The host buffer with `buffer_extra=0` is approximately 1.9 seconds. Setting `hardware_volume=1` routes volume control directly to the speaker instead, which responds in about one second.
+For foobar2000 PCM output, pause/resume use the speaker raw-volume command, with paced PCM silence as fallback. Stop and skip still carry transport lifecycle costs. The host queue with `buffer_extra=0` is approximately 1.9 seconds, not a current end-to-end latency measurement. `hardware_volume=1` routes the foobar volume slider directly to the speaker. See the [physical test status](https://github.com/travnie/wambridge/blob/main/foobar/README.md#physical-m5-checklist).
 
 <Tip>
   If you need more responsive volume control, enable `hardware_volume=1` in your configuration. See the foobar2000 plugin guide for the full configuration reference.
