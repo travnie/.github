@@ -37,12 +37,13 @@ Control behavior depends on the active playback source:
 
 | Source type | Pause/resume | Notes |
 | --- | --- | --- |
+| CLI URL stream | UIC pause; `--play` rejects URL resume | Start the source again instead of relying on resume |
 | foobar2000 PCM output | Raw-volume command; paced PCM silence fallback | Stop and skip retain transport lifecycle costs |
 | Native TuneIn | CPM commands via port `55001` | Fast response |
 | DLNA / Share | Source-specific controls | Finite Share path available; foobar context-menu integration still needs physical M5 validation |
 
 <Warning>
-  Samsung URL playback (WAM Bridge streams) cannot be reliably resumed after a stop. If you stop a WAM Bridge stream, start a new playback session rather than using `--play`.
+  CLI URL playback cannot be reliably resumed after pause or stop; `--play` rejects that source mode. Start a new playback session. Native TuneIn and DLNA resume use their own control routes. See the [implementation](https://github.com/travnie/wambridge/blob/main/src/wambridge/samsung.py).
 </Warning>
 
 ## Hardware volume routing
