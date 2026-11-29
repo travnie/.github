@@ -2,7 +2,7 @@
 """Build brand badges (icon tile + label) and README snippets.
 
 Icons: @lobehub/icons-static-svg (MIT). Usage:
-  npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-*.tgz
+  npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-1.101.0.tgz
   python3 assets/badges/build.py   # from the dir holding package/icons
 Needs Pillow + a bold font for label widths (DejaVu Sans/Verdana; BADGE_FONT to override).
 
@@ -312,7 +312,7 @@ def readme(rows, live) -> str:
 def main():
     icons = ICONS
     if not icons.is_dir():
-        sys.exit(f"{icons} missing: npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-*.tgz")
+        sys.exit(f"{icons} missing: npm pack @lobehub/icons-static-svg@1.101.0 && tar xzf lobehub-icons-static-svg-1.101.0.tgz")
     font, scale = load_font()
     brands = {slug: checked_svg(slug, badge(slug, label, icon, c1, c2, ex, icons, font, scale), icon=True)
               for _, slug, label, icon, _, c1, c2, ex in BADGES}
