@@ -1,0 +1,9 @@
+---
+title: "Remotely Save: Google Drive deduplication patch"
+sidebarTitle: "Remotely Save patch"
+description: "Personal-use patch and isolated tests for the Obsidian Remotely Save Google Drive duplicate-file bug."
+---
+
+A local patch for the installed upstream Remotely Save Obsidian plugin. It switches repeated file uploads to updates of existing IDs and handles duplicate files, not folders.
+
+The harness matches exact upstream build anchors; a mismatch fails closed. CI verifies against a fake Drive and never uploads a patched plugin. Upstream licensing restricts use and redistribution; no modified binaries are published. Review the dry-run and apply instructions in the [maintained source](https://github.com/travnie/twojstar/tree/main/addons/remotely-save-gdrive-patch). Back up affected data before applying; an upstream update can replace the local patch.

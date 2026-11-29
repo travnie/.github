@@ -1,10 +1,10 @@
 ---
 title: "WAM Bridge: Stream Audio to Samsung Multiroom Speakers"
 sidebarTitle: "Introduction"
-description: "WAM Bridge is a Windows CLI and foobar2000 plugin for streaming audio over Wi-Fi to Samsung Wireless Audio Multiroom speakers, including the Shape M5."
+description: "WAM Bridge is a Windows CLI, foobar2000 plugin and Android adapter for streaming audio over Wi-Fi to Samsung Wireless Audio Multiroom speakers, including the Shape M5."
 ---
 
-WAM Bridge is a Windows-first Python bridge that lets you stream audio from your PC to Samsung Wireless Audio Multiroom speakers over Wi-Fi. It supports two paths: a command-line tool that serves a tokenized local stream via Samsung's `SetUrlPlayback` API, and a foobar2000 output component that routes whatever foobar is playing (including internet radio) directly to your speaker.
+WAM Bridge is a Windows-first Python bridge that lets you stream audio from your PC to Samsung Wireless Audio Multiroom speakers over Wi-Fi. Its original paths are: a command-line tool that serves a tokenized local stream via Samsung's `SetUrlPlayback` API, and a foobar2000 output component that routes whatever foobar is playing (including internet radio) directly to your speaker.
 
 Everything here was measured against a physical SPK-WAM550 running firmware `WAM550WWB-3117.1`. Other models in the Samsung WAM family are untested.
 
@@ -32,11 +32,15 @@ Everything here was measured against a physical SPK-WAM550 running firmware `WAM
   </Card>
 </CardGroup>
 
+## Android and finite playback
+
+[Android adapter and Share playback](/wambridge/android-share): native radio and UPnP renderer, Wi-Fi handoff recovery, finite DLNA playback through the CLI and foobar context menu. The latter still requires a physical M5 acceptance pass.
+
 ## The latency note
 
 The last measured end-to-end FLAC latency was 6.7 seconds (historical figure, measured before the host buffer was reduced). With `buffer_extra=0`, the host queue is approximately 1.9 seconds. A fresh ear-to-clock measurement has not been taken yet, so the 6.7 s figure is outdated rather than current.
 
-Earlier clean runs showed a correct host clock and seekbar, but they do not establish uninterrupted speaker playback on the current network link. Pause, stop, and skip still carry PCM pipeline latency because they act through the PCM path. Setting `hardware_volume=1` routes the volume slider directly to the speaker for lower-latency volume control.
+Earlier clean runs showed a correct host clock and seekbar, but they do not establish uninterrupted speaker playback on the current network link. Pause/resume use the speaker raw-volume command with paced silence as fallback. Stop and skip still carry transport lifecycle costs. Setting `hardware_volume=1` routes the volume slider directly to the speaker for lower-latency volume control.
 
 ## Hardware compatibility and validation
 
