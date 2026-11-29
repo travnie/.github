@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="28" viewBox="0 0 116 28" role="img" aria-label="Liquid AI">
+  <title>Liquid AI</title>
+  <defs>
+    <linearGradient id="liquid-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#373737"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <linearGradient id="liquid-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="liquid-clip"><rect width="116" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#liquid-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/>
+    <rect x="34" width="82" height="28" fill="url(#liquid-g)"/>
+    <rect x="34" width="82" height="14" fill="url(#liquid-shine)"/>
+    <rect x="34" width="1" height="28" fill="#111111" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="115" height="27" rx="5.5" fill="none" stroke="#111111" stroke-opacity=".55"/>
+  <!-- icon: lobehub/lobe-icons (liquid), MIT -->
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24" fill="#111111" fill-rule="evenodd"><path d="M12.028 8.546l-.008.005 3.03 5.25a3.94 3.94 0 01.643 2.162c0 .754-.212 1.46-.58 2.062l6.173-1.991L11.63 0 9.304 3.872l2.724 4.674zM6.837 24l4.85-4.053h-.013c-2.219 0-4.017-1.784-4.017-3.984 0-.794.235-1.534.64-2.156l2.865-4.976-2.381-4.087L2 16.034 6.83 24h.007zM13.737 19.382h-.001L8.222 24h8.182l4.148-6.769-6.815 2.151z"/></svg>
+  <text x="75" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">Liquid AI</text>
+</svg>

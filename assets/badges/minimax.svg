@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28" role="img" aria-label="MiniMax">
+  <title>MiniMax</title>
+  <defs>
+    <linearGradient id="minimax-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d51c70"/>
+      <stop offset="1" stop-color="#bd3929"/>
+    </linearGradient>
+    <linearGradient id="minimax-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="minimax-clip"><rect width="108" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#minimax-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/>
+    <rect x="34" width="74" height="28" fill="url(#minimax-g)"/>
+    <rect x="34" width="74" height="14" fill="url(#minimax-shine)"/>
+    <rect x="34" width="1" height="28" fill="#bd3929" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="107" height="27" rx="5.5" fill="none" stroke="#bd3929" stroke-opacity=".55"/>
+  <!-- icon: lobehub/lobe-icons (minimax-color), MIT -->
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24"><defs><linearGradient id="minimax-lobe-icons-minimax-_R_0_" x1="0%" x2="100.182%" y1="50.057%" y2="50.057%"><stop offset="0%" stop-color="#E2167E"></stop><stop offset="100%" stop-color="#FE603C"></stop></linearGradient></defs><path d="M16.278 2c1.156 0 2.093.927 2.093 2.07v12.501a.74.74 0 00.744.709.74.74 0 00.743-.709V9.099a2.06 2.06 0 012.071-2.049A2.06 2.06 0 0124 9.1v6.561a.649.649 0 01-.652.645.649.649 0 01-.653-.645V9.1a.762.762 0 00-.766-.758.762.762 0 00-.766.758v7.472a2.037 2.037 0 01-2.048 2.026 2.037 2.037 0 01-2.048-2.026v-12.5a.785.785 0 00-.788-.753.785.785 0 00-.789.752l-.001 15.904A2.037 2.037 0 0113.441 22a2.037 2.037 0 01-2.048-2.026V18.04c0-.356.292-.645.652-.645.36 0 .652.289.652.645v1.934c0 .263.142.506.372.638.23.131.514.131.744 0a.734.734 0 00.372-.638V4.07c0-1.143.937-2.07 2.093-2.07zm-5.674 0c1.156 0 2.093.927 2.093 2.07v11.523a.648.648 0 01-.652.645.648.648 0 01-.652-.645V4.07a.785.785 0 00-.789-.78.785.785 0 00-.789.78v14.013a2.06 2.06 0 01-2.07 2.048 2.06 2.06 0 01-2.071-2.048V9.1a.762.762 0 00-.766-.758.762.762 0 00-.766.758v3.8a2.06 2.06 0 01-2.071 2.049A2.06 2.06 0 010 12.9v-1.378c0-.357.292-.646.652-.646.36 0 .653.29.653.646V12.9c0 .418.343.757.766.757s.766-.339.766-.757V9.099a2.06 2.06 0 012.07-2.048 2.06 2.06 0 012.071 2.048v8.984c0 .419.343.758.767.758.423 0 .766-.339.766-.758V4.07c0-1.143.937-2.07 2.093-2.07z" fill="url(#minimax-lobe-icons-minimax-_R_0_)" fill-rule="nonzero"/></svg>
+  <text x="71" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">MiniMax</text>
+</svg>

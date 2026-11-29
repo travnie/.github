@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28" role="img" aria-label="Dots Studio">
+  <title>Dots Studio</title>
+  <defs>
+    <linearGradient id="dots-studio-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#373737"/>
+      <stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="dots-studio-shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="dots-studio-clip"><rect width="132" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#dots-studio-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/>
+    <rect x="34" width="98" height="28" fill="url(#dots-studio-g)"/>
+    <rect x="34" width="98" height="14" fill="url(#dots-studio-shine)"/>
+    <rect x="34" width="1" height="28" fill="#141414" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="131" height="27" rx="5.5" fill="none" stroke="#141414" stroke-opacity=".55"/>
+  <!-- icon: lobehub/lobe-icons (dotsstudio), MIT -->
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24" fill="#111111" fill-rule="evenodd"><path d="M8.429 23.18a67 67 0 0 1-.423-2.074c0-.024 2.298-.042 5.106-.042 4.836 0 5.104.005 5.077.098a19 19 0 0 0-.148.714c-.066.34-.158.787-.204.996l-.084.378h-4.651c-3.671 0-4.656-.015-4.673-.07m1.89-6.37-6.351-1.1-.054-.195c-.05-.177-.025-.247.286-.836 1.975-3.727 5.2-7.438 8.824-10.153 1.898-1.422 4.002-2.647 6.013-3.502.733-.311.744-.314.897-.218l.17.106c.01.005-.728 3.81-1.64 8.457-.91 4.645-1.655 8.47-1.655 8.5s-.032.052-.07.048-2.928-.502-6.42-1.107m4.799-1.675c.293-1.376 2.09-10.679 2.067-10.701-.017-.017-.354.172-.75.418-2.186 1.362-3.772 2.637-5.599 4.501a27.4 27.4 0 0 0-3.302 4.03c-.367.545-.419.648-.331.668.25.056 7.628 1.337 7.737 1.343.101.006.13-.037.178-.26z"/></svg>
+  <text x="83" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">Dots Studio</text>
+</svg>

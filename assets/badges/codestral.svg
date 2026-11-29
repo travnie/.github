@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" viewBox="0 0 122 28" role="img" aria-label="Codestral">
+  <title>Codestral</title>
+  <defs>
+    <linearGradient id="b-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d04b08"/><stop offset="1" stop-color="#933800"/></linearGradient>
+    <linearGradient id="b-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <clipPath id="b-clip"><rect width="122" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#b-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/><rect x="34" width="88" height="28" fill="url(#b-g)"/><rect x="34" width="88" height="14" fill="url(#b-shine)"/><rect x="34" width="1" height="28" fill="#933800" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="121" height="27" rx="5.5" fill="none" stroke="#933800" stroke-opacity=".55"/>
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24"><svg width="24" height="24" viewBox="0 0 160 160" fill="none"><rect x="32" y="24" width="96" height="80" fill="#FFCC9A"/>
+<rect x="40" y="32" width="80" height="64" fill="#151524"/>
+<rect width="80" height="8" transform="matrix(1 0 0 -1 40 112)" fill="#B75002"/>
+<rect width="96" height="24" transform="matrix(1 0 0 -1 32 136)" fill="#FFCC9A"/>
+<rect width="32" height="8" transform="matrix(1 0 0 -1 40 128)" fill="#B75002"/>
+<rect width="8" height="8" transform="matrix(1 0 0 -1 112 128)" fill="#B75002"/>
+<rect x="60" y="44" width="8" height="8" fill="#FEC63A"/>
+<rect x="92" y="44" width="8" height="8" fill="#FEC63A"/>
+<rect x="76" y="68" width="8" height="8" fill="#FA500F"/>
+<rect x="60" y="68" width="8" height="8" fill="#FA500F"/>
+<rect x="92" y="68" width="8" height="8" fill="#FA500F"/>
+<rect x="60" y="52" width="16" height="8" fill="#FFAF01"/>
+<rect x="52" y="76" width="24" height="8" fill="#E61300"/>
+<rect x="84" y="76" width="24" height="8" fill="#E61300"/>
+<rect x="60" y="60" width="40" height="8" fill="#FF8204"/>
+<rect x="84" y="52" width="16" height="8" fill="#FFAF01"/></svg></svg>
+  <text x="78" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">Codestral</text>
+</svg>

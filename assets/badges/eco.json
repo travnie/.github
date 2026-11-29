@@ -26,7 +26,14 @@
  ["Reviewers", "greptile", "Greptile", "https://travny.pages.dev/badges/"],
  ["Reviewers", "sourcery", "Sourcery", "https://travny.pages.dev/badges/"],
  ["Reviewers", "mergify", "Mergify", "https://travny.pages.dev/badges/"],
- ["Reviewers", "dependabot", "Dependabot", "https://travny.pages.dev/badges/"]
+ ["Reviewers", "dependabot", "Dependabot", "https://travny.pages.dev/badges/"],
+ ["Mistral models", "mistral-7b", "Mistral 7B", "https://docs.mistral.ai/models/mistral-7b"],
+ ["Mistral models", "codestral", "Codestral", "https://docs.mistral.ai/models/codestral"],
+ ["Mistral models", "devstral", "Devstral", "https://docs.mistral.ai/models/devstral"],
+ ["Mistral models", "magistral", "Magistral", "https://docs.mistral.ai/models/magistral-medium"],
+ ["Mistral models", "mistral-small", "Mistral Small", "https://docs.mistral.ai/models/mistral-small"],
+ ["Mistral models", "mistral-medium", "Mistral Medium", "https://docs.mistral.ai/models/mistral-medium"],
+ ["Mistral models", "mistral-large-4", "Mistral Large 4", "https://docs.mistral.ai/models/mistral-large"]
 ], "live": [
  ["feedseek/feeds", "https://trvny.github.io/feedseek/"],
  ["tvpi/channels", "https://travny.pages.dev/tv/"],

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="28" viewBox="0 0 121 28" role="img" aria-label="Magistral">
+  <title>Magistral</title>
+  <defs>
+    <linearGradient id="b-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d04b08"/><stop offset="1" stop-color="#044298"/></linearGradient>
+    <linearGradient id="b-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <clipPath id="b-clip"><rect width="121" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#b-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/><rect x="34" width="87" height="28" fill="url(#b-g)"/><rect x="34" width="87" height="14" fill="url(#b-shine)"/><rect x="34" width="1" height="28" fill="#044298" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="120" height="27" rx="5.5" fill="none" stroke="#044298" stroke-opacity=".55"/>
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24"><svg width="24" height="24" viewBox="0 0 160 160" fill="none"><rect x="32" y="24" width="96" height="16" fill="#FEC63A"/>
+<rect x="136" y="32" width="96" height="16" transform="rotate(90 136 32)" fill="#0082E6"/>
+<rect x="22" y="45" width="90" height="91" fill="#FA500F"/>
+<rect width="8" height="96" transform="matrix(-1 0 0 1 24 40)" fill="#044298"/>
+<rect width="8" height="96" transform="matrix(-1 0 0 1 56 48)" fill="#044298"/>
+<rect width="8" height="96" transform="matrix(-1 0 0 1 88 48)" fill="#044298"/>
+<rect width="8" height="96" transform="matrix(1.19249e-08 -1 -1 -1.19249e-08 120 80)" fill="#044298"/>
+<rect width="8" height="96" transform="matrix(1.19249e-08 -1 -1 -1.19249e-08 120 112)" fill="#044298"/>
+<path d="M88 103.999V72H80.0031V79.9965H72V87.9993H64.0031V79.9965H56V72H47.9969V103.999H40V112.001H64.0031V103.999H56V96.0021H64.0031V103.999H72V96.0021H80.0031V103.999H72V112.001H96.0031V103.999H88Z" fill="#F2F1E8"/>
+<rect width="8" height="96" transform="matrix(1.19249e-08 -1 -1 -1.19249e-08 120 144)" fill="#044298"/>
+<rect width="8" height="88" transform="matrix(1.19249e-08 -1 -1 -1.19249e-08 112 48)" fill="#044298"/>
+<rect width="8" height="88" transform="matrix(-1 0 0 1 120 48)" fill="#044298"/>
+<rect width="8" height="96" transform="matrix(-1 0 0 1 144 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 32 32)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 120 40)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 96 32)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 128 64)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 128 96)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 64 32)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 128 128)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 40 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 48 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 128 32)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 104 24)" fill="#044298"/>
+<rect width="96" height="8" transform="matrix(-1 0 0 1 136 16)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 112 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 80 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 136 56)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 136 88)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 72 24)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 136 120)" fill="#044298"/>
+<rect width="8" height="8" transform="matrix(-1 0 0 1 136 24)" fill="#044298"/></svg></svg>
+  <text x="77.5" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">Magistral</text>
+</svg>
