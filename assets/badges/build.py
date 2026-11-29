@@ -83,14 +83,14 @@ BADGES = [
     ("Models", "meta-ai", "Meta AI", "metaai-color", "https://www.meta.ai/", "#8245e8", "#5042ff", {}),
     ("Models", "gemma", "Gemma", "gemma-color", "https://ai.google.dev/gemma", "#446eff", "#2e77d5", {}),
     ('Models', 'nano-banana', 'Nano Banana', 'nanobanana-color', 'https://gemini.google/overview/image-generation/', '#f9c23c', '#eaa827', {'text': '#342400'}),
-    ('Models', 'xiaomi-mi-mo', 'Xiaomi MiMo', 'xiaomimimo', 'https://mimo.xiaomi.com/', '#e95500', '#a93400', {'ink': '#e95500'}),
+    ('Models', 'xiaomi-mi-mo', 'Xiaomi MiMo', 'xiaomimimo', 'https://mimo.mi.com/', '#e95500', '#a93400', {'ink': '#e95500'}),
     ('Models', 'hunyuan', 'Hunyuan', 'hunyuan-color', 'https://hunyuan.tencent.com/', '#0055e9', '#003b9f', {}),
     ('Models', 'poolside', 'Poolside', 'poolside-color', 'https://poolside.ai/', '#4137ff', '#29229f', {}),
     ('Models', 'muse', 'Muse', 'muse-color', 'https://www.meta.ai/', '#0866df', '#0040dc', {}),
     ('Models', 'minimax', 'MiniMax', 'minimax-color', 'https://www.minimax.io/', '#d51c70', '#bd3929', {}),
     ('Models', 'ling', 'Ling', 'ling-color', 'https://www.inclusionai.com/', '#144dff', '#1035a9', {}),
     ('Models', 'liquid', 'Liquid AI', 'liquid', 'https://www.liquid.ai/', '#373737', '#111111', {}),
-    ('Models', 'dots-studio', 'Dots Studio', 'dotsstudio', 'https://dots.llm.ai/', '#373737', '#141414', {}),
+    ('Models', 'dots-studio', 'Dots Studio', 'dotsstudio', 'https://studio.dots.ai/', '#373737', '#141414', {}),
 ]
 # hand-made badges kept as-is, listed in README only
 EXTRA = [("Infra", "docs7", "Docs7", "https://travnie.docs7.io/")]
@@ -98,10 +98,10 @@ EXTRA = [("Infra", "docs7", "Docs7", "https://travnie.docs7.io/")]
 LIVE = "https://travny.pages.dev"
 ECO_GROUPS = ["Brand", "Apps", "Workshop", "Bots", "Reviewers", "Mistral models"]
 ECO_LINKS = {
-    'mistral-7b': 'https://docs.mistral.ai/models/mistral-7b',
+    'mistral-7b': 'https://docs.mistral.ai/models',
     'codestral': 'https://docs.mistral.ai/models/codestral',
     'devstral': 'https://docs.mistral.ai/models/devstral',
-    'magistral': 'https://docs.mistral.ai/models/magistral-medium',
+    'magistral': 'https://docs.mistral.ai/models',
     'mistral-small': 'https://docs.mistral.ai/models/mistral-small',
     'mistral-medium': 'https://docs.mistral.ai/models/mistral-medium',
     'mistral-large-4': 'https://docs.mistral.ai/models/mistral-large',
