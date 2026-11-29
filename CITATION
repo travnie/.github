@@ -3,12 +3,18 @@ title: "滚"
 message: kurde
 type: software
 authors:
-  - name: trvny
-  - name: claude
-  - name: chatgpt
+  - affiliation: '@travnie'
+    family-names: trvny
+    name: travny
+  - affiliation: '@anthropics'
+    family-names: Claude
+  - affiliation: '@mistral'
+    family-names: mistral-vibe
+  - affiliation: '@actions'
+    family-names: actions-user
+  - affiliation: '@openai'
+    family-names: ChatGPT
   - name: codex
-  - name: Copilot
-  - name: actions-user
   - name: github-actions[bot]
   - name: dependabot[bot]
   - name: chatgpt-codex-connector[bot]
@@ -23,9 +29,9 @@ authors:
   - name: mergify[bot]
 identifiers:
   - type: url
-    value: 'https://trfny.com'
+    value: 'https://bartek.lol'
 repository-code: 'https://github.com/travnie/.github'
 url: 'https://trfny.com/'
-license: ISC
+license: CC-BY-4.0
 version: 0.0.0
 date-released: '2026-08-29'
