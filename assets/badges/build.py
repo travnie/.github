@@ -214,7 +214,7 @@ def fetch(path: str) -> str:
 
 def checked_svg(name: str, svg: str, icon: bool) -> str:
     """Reject non-SVG, unsafe or icon-less responses before anything is written."""
-    if not re.match(r"\s*(?:<\?xml\s+[^?]*\?>\s*)?<svg\b", svg) or UNSAFE_SVG.search(svg):
+    if not re.match(r"(?:<\?xml\s+[^?]*\?>)?\s*<svg\b", svg) or UNSAFE_SVG.search(svg):
         raise SystemExit(f"{name}: not a clean SVG")
     if icon and svg.count("<svg") < 2:  # badge = root svg + nested icon svg
         raise SystemExit(f"{name}: snapshot without icon, retry later")
