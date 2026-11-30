@@ -2,14 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/travnie/.github/main/assets/file_0000000010c481f4b47204eea8b9d16e.png" alt="twójstar" width="256">
 
-# twójstar
+# twojstar
 ## TWÓJ STARY INCORPORATED™
 
 **把开源项目收进同一个屋檐下：应用、订阅源、媒体、自动化，以及那些不知怎么就长成基础设施的小机器。**
 
 [![organization](https://img.shields.io/badge/travnie-181717?style=for-the-badge&logo=github)](https://github.com/travnie)
 [![Docs7](https://raw.githubusercontent.com/travnie/.github/main/assets/badges/docs7.svg)](https://travnie.docs7.io/)
-[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://trfny.com)
+[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://travny.pages.dev)
 
 <sub></sub>
 
@@ -28,9 +28,8 @@
 
 | 项目 | 主页 | 里面有什么 |
 | --- | --- | --- |
-| 🏢 **组织默认配置** | [`.github`](https://github.com/travnie/.github) | 组织主页、社区文件、主页同步和组织级基础设施 |
 | 🚗 **Autka** | [`travnie/Autka`](https://github.com/travnie/Autka) | Android/KMP 汽车信息聚合器及后端 |
-| 🤖 **LlmBench** | [`travnie/llmbench`](https://github.com/travnie/llmbench) | 用于通过账户和免费提供商访问 LLM 的 Android 工作区 |
+| 🤖 **Aistee** | [`travnie/aistee`](https://github.com/travnie/aistee) | 用于通过账户和免费提供商访问 LLM 的 Android 工作区 |
 | 🐤 **Kanarek** | [`travnie/kanarek`](https://github.com/travnie/kanarek) | RSS/Atom 阅读器、小组件、广播/IPTV 和 Worker 后端 |
 | 📡 **Feedseek** | [`trvny/feedseek`](https://github.com/trvny/feedseek) | 订阅源发现、修复和生成 |
 | 📺 **TVPI** | [`trvny/tvpi`](https://github.com/trvny/tvpi) | IPTV 工具、Web 入口和 Worker 组件 |
