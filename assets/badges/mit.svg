@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85" height="28" viewBox="0 0 85 28" role="img" aria-label="MIT license">
+  <title>MIT license</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16845d"/><stop offset="1" stop-color="#096143"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect width="85" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="34" height="28" fill="#f8fafc"/>
+    <rect x="34" width="51" height="28" fill="url(#g)"/>
+    <rect x="34" width="51" height="14" fill="url(#shine)"/>
+    <rect x="34" width="1" height="28" fill="#096143" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="84" height="27" rx="5.5" fill="none" stroke="#096143" stroke-opacity=".55"/>
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#096143" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0"/><path d="M12 14v3"/></svg>
+  <text x="59.5" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">MIT</text>
+</svg>
