@@ -323,7 +323,7 @@ def main():
         asset = HERE / f"{slug}.svg"
         if not asset.is_file():
             sys.exit(f"Missing hand-made badge: {asset.name}")
-        checked_svg(slug, asset.read_text(), icon=False)
+        checked_svg(slug, re.sub(r"^\s*<\?xml\s+[^?]*\?>", "", asset.read_text(encoding="utf-8-sig"), count=1), icon=False)
     font, scale = load_font()
     brands = {slug: checked_svg(slug, badge(slug, label, icon, c1, c2, ex, icons, font, scale), icon=True)
               for _, slug, label, icon, _, c1, c2, ex in BADGES}
