@@ -2,14 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/travnie/.github/main/assets/file_0000000010c481f4b47204eea8b9d16e.png" alt="twójstar" width="256">
 
-# twójstar
+# twojstar
 ## TWÓJ STARY INCORPORATED™
 
 **Open source pod jednym dachem: aplikacje, feedy, multimedia, automatyzacja i małe maszyny, które jakimś cudem stały się infrastrukturą.**
 
 [![organization](https://img.shields.io/badge/travnie-181717?style=for-the-badge&logo=github)](https://github.com/travnie)
 [![Docs7](https://raw.githubusercontent.com/travnie/.github/main/assets/badges/docs7.svg)](https://travnie.docs7.io/)
-[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://trfny.com)
+[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://travny.pages.dev)
 
 <sub></sub>
 
@@ -28,9 +28,8 @@
 
 | projekt | dom | co tam mieszka |
 | --- | --- | --- |
-| 🏢 **Ustawienia organizacji** | [`.github`](https://github.com/travnie/.github) | profil, pliki społeczności, synchronizacja profilu i organizacyjna hydraulika |
 | 🚗 **Autka** | [`travnie/Autka`](https://github.com/travnie/Autka) | agregator ogłoszeń samochodowych Android/KMP i backend |
-| 🤖 **LlmBench** | [`travnie/llmbench`](https://github.com/travnie/llmbench) | środowisko Android do dostępu do LLM-ów przez konta i darmowych providerów |
+| 🤖 **Aistee** | [`travnie/aistee`](https://github.com/travnie/aistee) | środowisko Android do dostępu do LLM-ów przez konta i darmowych providerów |
 | 🐤 **Kanarek** | [`travnie/kanarek`](https://github.com/travnie/kanarek) | czytnik RSS/Atom, widgety, radio/IPTV i backend Workera |
 | 📡 **Feedseek** | [`trvny/feedseek`](https://github.com/trvny/feedseek) | wykrywanie, naprawianie i generowanie feedów |
 | 📺 **TVPI** | [`trvny/tvpi`](https://github.com/trvny/tvpi) | narzędzia IPTV, webowe punkty wejścia i kawałki Workera |
