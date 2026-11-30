@@ -214,7 +214,7 @@ def fetch(path: str) -> str:
 
 def checked_svg(name: str, svg: str, icon: bool) -> str:
     """Reject non-SVG, unsafe or icon-less responses before anything is written."""
-    if not re.match(r"\s*<svg\b", svg) or UNSAFE_SVG.search(svg):
+    if not re.match(r"\s*(?:<\?xml\s+[^?]*\?>\s*)?<svg\b", svg) or UNSAFE_SVG.search(svg):
         raise SystemExit(f"{name}: not a clean SVG")
     if icon and svg.count("<svg") < 2:  # badge = root svg + nested icon svg
         raise SystemExit(f"{name}: snapshot without icon, retry later")
@@ -323,7 +323,11 @@ def main():
         asset = HERE / f"{slug}.svg"
         if not asset.is_file():
             sys.exit(f"Missing hand-made badge: {asset.name}")
-        checked_svg(slug, re.sub(r"^\s*<\?xml\s+[^?]*\?>", "", asset.read_text(encoding="utf-8-sig"), count=1), icon=False)
+        try:
+            svg = asset.read_text(encoding="utf-8-sig")
+        except UnicodeDecodeError:
+            sys.exit(f"{slug}: SVG must be UTF-8")
+        checked_svg(slug, svg, icon=False)
     font, scale = load_font()
     brands = {slug: checked_svg(slug, badge(slug, label, icon, c1, c2, ex, icons, font, scale), icon=True)
               for _, slug, label, icon, _, c1, c2, ex in BADGES}
