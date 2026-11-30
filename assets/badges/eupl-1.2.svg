@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="28" viewBox="0 0 120 28" role="img" aria-label="EUPL-1.2 license">
   <title>EUPL-1.2 license</title>
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2457b5"/><stop offset="1" stop-color="#143b82"/></linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <clipPath id="clip"><rect width="120" height="28" rx="6"/></clipPath>
+    <linearGradient id="eupl-1-2-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2457b5"/><stop offset="1" stop-color="#143b82"/></linearGradient>
+    <linearGradient id="eupl-1-2-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="eupl-1-2-clip"><rect width="120" height="28" rx="6"/></clipPath>
   </defs>
-  <g clip-path="url(#clip)">
+  <g clip-path="url(#eupl-1-2-clip)">
     <rect width="34" height="28" fill="#f8fafc"/>
-    <rect x="34" width="86" height="28" fill="url(#g)"/>
-    <rect x="34" width="86" height="14" fill="url(#shine)"/>
+    <rect x="34" width="86" height="28" fill="url(#eupl-1-2-g)"/>
+    <rect x="34" width="86" height="14" fill="url(#eupl-1-2-shine)"/>
     <rect x="34" width="1" height="28" fill="#143b82" fill-opacity=".5"/>
   </g>
   <rect x=".5" y=".5" width="119" height="27" rx="5.5" fill="none" stroke="#143b82" stroke-opacity=".55"/>
