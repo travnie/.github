@@ -9,7 +9,7 @@
 
 [![organization](https://img.shields.io/badge/travnie-181717?style=for-the-badge&logo=github)](https://github.com/travnie)
 [![Docs7](https://raw.githubusercontent.com/travnie/.github/main/assets/badges/docs7.svg)](https://travnie.docs7.io/)
-[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://travny.pages.dev)
+[![Cloudflare](https://workers.cloudflare.com/built-with-cloudflare.svg)](https://bartek.travny.workers.dev)
 
 <sub></sub>
 

@@ -9,7 +9,7 @@ Needs Pillow + a bold font for label widths (DejaVu Sans/Verdana; BADGE_FONT to 
 Style mirrors docs7.svg (hand-made, not generated). Add a badge = add a BADGES row.
 
 Ecosystem badges (twojstar, apps, bots, reviewers) are snapshots of the live
-service at travny.pages.dev/badge (source: trvny/trvny pages/functions/_shared/eco.js);
+service at bartek.travny.workers.dev/badge (source: trvny/trvny pages/functions/_shared/eco.js);
 add them there, then rerun to refresh. Live counters/status stay links, never snapshots.
 --offline: skip the live service, reuse eco.json (last snapshot manifest).
 """
@@ -101,7 +101,7 @@ EXTRA = [
     ("Licenses", "eupl-1.2", "EUPL-1.2", "https://spdx.org/licenses/EUPL-1.2"),
 ]
 
-LIVE = "https://travny.pages.dev"
+LIVE = "https://bartek.travny.workers.dev"
 ECO_GROUPS = ["Brand", "Apps", "Workshop", "Bots", "Reviewers", "Mistral models"]
 ECO_LINKS = {
     'mistral-7b': 'https://docs.mistral.ai/models',
@@ -113,12 +113,12 @@ ECO_LINKS = {
     'mistral-large-4': 'https://docs.mistral.ai/models/mistral-large',
 
     "twojstar": "https://github.com/travnie",
-    "papiesz": "https://travny.pages.dev/papagenerator/",
-    "papagenerator": "https://travny.pages.dev/papagenerator/",
+    "papiesz": "https://bartek.travny.workers.dev/papagenerator/",
+    "papagenerator": "https://bartek.travny.workers.dev/papagenerator/",
     "feedseek": "https://trvny.github.io/feedseek/",
     "kanarek": "https://github.com/travnie/kanarek",
     "autka": "https://github.com/travnie/Autka",
-    "tvpi": "https://travny.pages.dev/tv/",
+    "tvpi": "https://bartek.travny.workers.dev/tv/",
     "aistee": "https://github.com/travnie/aistee",
     "benches": "https://github.com/travnie/twojstar",
     "codebench": "https://codebench.travny.workers.dev/",
@@ -129,9 +129,9 @@ ECO_LINKS = {
 # live-only routes -> link target; anything else in the catalogue's Live group links to /badges/
 LIVE_LINKS = {
     "feedseek/feeds": "https://trvny.github.io/feedseek/",
-    "tvpi/channels": "https://travny.pages.dev/tv/",
+    "tvpi/channels": "https://bartek.travny.workers.dev/tv/",
     "status/kanarek": "https://kanarek.travny.workers.dev/health",
-    "status/tvpi": "https://travny.pages.dev/tv/",
+    "status/tvpi": "https://bartek.travny.workers.dev/tv/",
     "status/feedseek": "https://trvny.github.io/feedseek/",
     "status/docbench": "https://docbench.travny.workers.dev/",
 }
