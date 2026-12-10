@@ -158,18 +158,27 @@ jobs:
               "$RUNNER_TEMP/github-backup-helpers/github-backup-metadata.cjs" \
               "$repo" "$mirror" "$metadata_dir"
 
-            restore_test="$GITHUB_WORKSPACE/work/restore-test/$owner/$name.git"
-            mkdir -p "$(dirname "$restore_test")"
-            git init --bare "$restore_test"
-            git -C "$mirror" push --mirror "$restore_test"
-            git -C "$restore_test" fsck --full
-            diff -u \
-              <(git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' | sort) \
-              <(git -C "$restore_test" for-each-ref --format='%(refname) %(objectname)' | sort)
-            rm -rf "$restore_test"
-
             git -C "$mirror" fsck --full
             tar -C "work/$owner" -czf "$archive" "$name.git"
+
+            restore_dir="$(mktemp -d "$RUNNER_TEMP/github-restore.XXXXXXXX")"
+            tar -C "$restore_dir" -xzf "$archive"
+            restored="$restore_dir/$name.git"
+            git -C "$restored" fsck --full
+            cmp "$mirror/HEAD" "$restored/HEAD"
+            git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' | sort > "$restore_dir/source-refs"
+            git -C "$restored" for-each-ref --format='%(refname) %(objectname)' | sort > "$restore_dir/restored-refs"
+            diff -u "$restore_dir/source-refs" "$restore_dir/restored-refs"
+            git -C "$mirror" lfs ls-files --all --long | awk '{print $1}' | sort -u > "$restore_dir/lfs-oids"
+            while IFS= read -r oid; do
+              [[ "$oid" =~ ^[0-9a-f]{64}$ ]] || exit 1
+              object="$restored/lfs/objects/${oid:0:2}/${oid:2:2}/$oid"
+              printf '%s  %s\n' "$oid" "$object" | sha256sum --check --status || {
+                echo "::error::Missing or corrupt restored LFS object $oid for $repo."
+                exit 1
+              }
+            done < "$restore_dir/lfs-oids"
+            rm -rf "$restore_dir"
             tar -C "work/github-metadata/$owner" \
               -czf "$metadata_archive" "$name"
           done < "$repos_file"
@@ -704,7 +713,7 @@ jobs:
                 strategy: 'full-mirror',
                 excluded_paths: [],
                 commit_map: null,
-                git_contributors_scope: 'source-history',
+                git_contributors_scope: 'unfiltered-source-history',
               },
               notes: [
                 'JSON and JSONL files preserve GitHub API identifiers, authors, timestamps, states, and URLs.',
