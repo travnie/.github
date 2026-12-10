@@ -26,8 +26,6 @@ env:
   WIF_PROVIDER: projects/944680215331/locations/global/workloadIdentityPools/github-backup/providers/github
   MAX_BACKUP_BYTES: "2147483648"
   MAX_BILLABLE_BYTES: "4294967296"
-  FILTERED_REPOSITORY: trvny/feedseek
-  FILTERED_PATHS: "cache feeds feedseek/cache feedseek/feeds"
 
 jobs:
   backup:
@@ -80,14 +78,6 @@ jobs:
           if ! git lfs version; then
             sudo apt-get update
             sudo apt-get install -y git-lfs
-          fi
-
-      - name: Ensure git-filter-repo is available
-        shell: bash
-        run: |
-          if ! git filter-repo --version >/dev/null 2>&1; then
-            python3 -m pip install --user git-filter-repo==2.47.0
-            echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           fi
 
       - &backup-prepare
@@ -164,79 +154,20 @@ jobs:
             if [[ -z "$api_token" ]]; then
               api_token="$PUBLIC_TOKEN"
             fi
-            backup_filter_paths=""
-            if [[ "$repo" == "$FILTERED_REPOSITORY" ]]; then
-              backup_filter_paths="$FILTERED_PATHS"
-            fi
-            GH_TOKEN="$api_token" GIT_AUTH_TOKEN="$token" \
-              BACKUP_GIT_FILTER_PATHS="$backup_filter_paths" node \
+            GH_TOKEN="$api_token" GIT_AUTH_TOKEN="$token" node \
               "$RUNNER_TEMP/github-backup-helpers/github-backup-metadata.cjs" \
               "$repo" "$mirror" "$metadata_dir"
-          
-            if [[ "$repo" == "$FILTERED_REPOSITORY" ]]; then
-              git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' \
-                | sort > "$metadata_dir/git-source-refs.txt"
-              filter_args=()
-              for filter_path in $FILTERED_PATHS; do
-                filter_args+=(--path "$filter_path")
-              done
-              git -C "$mirror" filter-repo "${filter_args[@]}" --invert-paths --force
-          
-              lfs_oids="$(mktemp)"
-              git -C "$mirror" lfs ls-files --all --long \
-                | awk '{print $1}' | sort -u > "$lfs_oids"
-              lfs_objects="$mirror/lfs/objects"
-              if [[ -d "$lfs_objects" ]]; then
-                while IFS= read -r -d '' lfs_object; do
-                  oid="$(basename "$lfs_object")"
-                  if ! grep -Fxq "$oid" "$lfs_oids"; then
-                    rm -f "$lfs_object"
-                  fi
-                done < <(find "$lfs_objects" -type f -print0)
-              fi
-              while IFS= read -r oid; do
-                [[ -n "$oid" ]] || continue
-                object="$lfs_objects/${oid:0:2}/${oid:2:2}/$oid"
-                if [[ ! -f "$object" ]]; then
-                  echo "::error::Missing retained LFS object $oid for $repo."
-                  exit 1
-                fi
-              done < "$lfs_oids"
-          
-              test -s "$mirror/filter-repo/commit-map"
-              cp "$mirror/filter-repo/commit-map" \
-                "$metadata_dir/git-rewrite-commit-map.txt"
-              git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' \
-                | sort > "$metadata_dir/git-backup-refs.txt"
-          
-              source_ref_names="$(mktemp)"
-              backup_ref_names="$(mktemp)"
-              awk '{print $1}' "$metadata_dir/git-source-refs.txt" > "$source_ref_names"
-              awk '{print $1}' "$metadata_dir/git-backup-refs.txt" > "$backup_ref_names"
-              diff -u "$source_ref_names" "$backup_ref_names"
-          
-              {
-                printf 'strategy=full-history-filtered-paths\n'
-                printf 'repository=%s\n' "$repo"
-                printf 'git_contributors_scope=unfiltered-source-history\n'
-                printf 'commit_map=git-rewrite-commit-map.txt\n'
-                printf 'excluded_paths:\n'
-                for filter_path in $FILTERED_PATHS; do
-                  printf '  - %s\n' "$filter_path"
-                done
-              } > "$metadata_dir/GIT_FILTER.txt"
-          
-              restore_test="$GITHUB_WORKSPACE/work/restore-test/$owner/$name.git"
-              mkdir -p "$(dirname "$restore_test")"
-              git init --bare "$restore_test"
-              git -C "$mirror" push --mirror "$restore_test"
-              git -C "$restore_test" fsck --full
-              diff -u \
-                <(git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' | sort) \
-                <(git -C "$restore_test" for-each-ref --format='%(refname) %(objectname)' | sort)
-              rm -rf "$restore_test"
-            fi
-          
+
+            restore_test="$GITHUB_WORKSPACE/work/restore-test/$owner/$name.git"
+            mkdir -p "$(dirname "$restore_test")"
+            git init --bare "$restore_test"
+            git -C "$mirror" push --mirror "$restore_test"
+            git -C "$restore_test" fsck --full
+            diff -u \
+              <(git -C "$mirror" for-each-ref --format='%(refname) %(objectname)' | sort) \
+              <(git -C "$restore_test" for-each-ref --format='%(refname) %(objectname)' | sort)
+            rm -rf "$restore_test"
+
             git -C "$mirror" fsck --full
             tar -C "work/$owner" -czf "$archive" "$name.git"
             tar -C "work/github-metadata/$owner" \
@@ -261,9 +192,6 @@ jobs:
             printf 'auth_mode=%s\n' "$auth_mode"
             printf 'metadata_export_schema_current=3\n'
             printf 'metadata_export_schema_source=per-archive:EXPORT.json\n'
-            if [[ -n "$FILTERED_REPOSITORY" ]]; then
-              printf 'filtered_git=%s:paths-%s\n' "$FILTERED_REPOSITORY" "${FILTERED_PATHS// /,}"
-            fi
             printf 'repositories:\n'
             sed 's/^/  - /' "$repos_file"
             printf 'archives:\n'
@@ -292,9 +220,6 @@ jobs:
           const [owner, repo] = repository.split('/', 2);
           const token = process.env.GH_TOKEN;
           if (!token) throw new Error('GH_TOKEN is required');
-          const backupGitFilterPaths = (process.env.BACKUP_GIT_FILTER_PATHS || '')
-            .split(/\s+/)
-            .filter(Boolean);
           
           function headers(extra = {}) {
             return {
@@ -776,15 +701,15 @@ jobs:
               counts,
               wiki,
               git_backup: {
-                strategy: backupGitFilterPaths.length ? 'full-history-filtered-paths' : 'full-mirror',
-                excluded_paths: backupGitFilterPaths,
-                commit_map: backupGitFilterPaths.length ? 'git-rewrite-commit-map.txt' : null,
-                git_contributors_scope: 'unfiltered-source-history',
+                strategy: 'full-mirror',
+                excluded_paths: [],
+                commit_map: null,
+                git_contributors_scope: 'source-history',
               },
               notes: [
                 'JSON and JSONL files preserve GitHub API identifiers, authors, timestamps, states, and URLs.',
                 'Binary attachments, Actions artifacts, releases, packages, and repository settings are not included.',
-                'git-contributors.json is derived from the unfiltered source mirror before backup-only history filtering.',
+                'git-contributors.json is derived from the source mirror without history rewriting.',
                 'When GitHub Wiki exists, wiki.git is a verified full Git mirror stored inside this metadata archive.',
               ],
             });
@@ -921,9 +846,6 @@ jobs:
             printf 'auth_mode=public-fallback\n'
             printf 'metadata_export_schema_current=3\n'
             printf 'metadata_export_schema_source=per-archive:EXPORT.json\n'
-            if [[ -n "$FILTERED_REPOSITORY" ]]; then
-              printf 'filtered_git=%s:paths-%s\n' "$FILTERED_REPOSITORY" "${FILTERED_PATHS// /,}"
-            fi
             printf 'metadata_scope=live-archive-union\n'
             printf 'repositories:\n'
             sed 's/^/  - /' "$repos"
@@ -1088,9 +1010,6 @@ jobs:
             echo
             echo "Destination: gs://${GCS_BUCKET}/github/"
             echo
-            if [[ -n "$FILTERED_REPOSITORY" ]]; then
-              echo "Filtered Git: ${FILTERED_REPOSITORY} (${FILTERED_PATHS})"
-            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
   validate:
