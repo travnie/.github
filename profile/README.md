@@ -122,7 +122,7 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 | Repository | PR | Title | Author | State | Updated |
 | --- | ---: | --- | --- | --- | --- |
 | travnie/aistee | [#493](https://github.com/travnie/aistee/pull/493) | experiment: AI Studio WebView variant (do not merge) | @trvny | draft | 2026-12-06 |
-| travnie/aistee | [#553](https://github.com/travnie/aistee/pull/553) | feat: native OpenAI web search with inline citations | @trvny | ready | 2026-12-10 |
+| travnie/wambridge | [#321](https://github.com/travnie/wambridge/pull/321) | chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions group | @dependabot[bot] | ready | 2026-12-10 |
 <!--OPEN_PRS:END-->
 
 ### 💬 Quote from the drawer
