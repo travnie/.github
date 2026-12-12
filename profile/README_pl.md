@@ -59,7 +59,7 @@
 | Repozytorium | PR | Tytuł | Autor | Stan | Aktualizacja |
 | --- | ---: | --- | --- | --- | --- |
 | travnie/aistee | [#493](https://github.com/travnie/aistee/pull/493) | experiment: AI Studio WebView variant (do not merge) | @trvny | wersja robocza | 2026-12-06 |
-| travnie/aistee | [#553](https://github.com/travnie/aistee/pull/553) | feat: native OpenAI web search with inline citations | @trvny | gotowy | 2026-12-10 |
+| travnie/wambridge | [#321](https://github.com/travnie/wambridge/pull/321) | chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions group | @dependabot[bot] | gotowy | 2026-12-10 |
 <!--OPEN_PRS:END-->
 
 ### 💬 Cytat z szuflady
