@@ -59,7 +59,7 @@
 | 仓库 | PR | 标题 | 作者 | 状态 | 更新 |
 | --- | ---: | --- | --- | --- | --- |
 | travnie/aistee | [#493](https://github.com/travnie/aistee/pull/493) | experiment: AI Studio WebView variant (do not merge) | @trvny | 草稿 | 2026-12-06 |
-| travnie/aistee | [#553](https://github.com/travnie/aistee/pull/553) | feat: native OpenAI web search with inline citations | @trvny | 就绪 | 2026-12-10 |
+| travnie/wambridge | [#321](https://github.com/travnie/wambridge/pull/321) | chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the actions group | @dependabot[bot] | 就绪 | 2026-12-10 |
 <!--OPEN_PRS:END-->
 
 ### 💬 抽屉里的名言
