@@ -33,7 +33,19 @@
  ["Mistral models", "magistral", "Magistral", "https://docs.mistral.ai/models"],
  ["Mistral models", "mistral-small", "Mistral Small", "https://docs.mistral.ai/models/mistral-small"],
  ["Mistral models", "mistral-medium", "Mistral Medium", "https://docs.mistral.ai/models/mistral-medium"],
- ["Mistral models", "mistral-large-4", "Mistral Large 4", "https://docs.mistral.ai/models/mistral-large"]
+ ["Mistral models", "mistral-large-4", "Mistral Large 4", "https://docs.mistral.ai/models/mistral-large"],
+ ["Self-hosted", "selfhst-caddy", "Caddy", "https://caddyserver.com/"],
+ ["Self-hosted", "selfhst-docker", "Docker", "https://www.docker.com/"],
+ ["Self-hosted", "selfhst-freshrss", "FreshRSS", "https://freshrss.org/"],
+ ["Self-hosted", "selfhst-home-assistant", "Home Assistant", "https://www.home-assistant.io/"],
+ ["Self-hosted", "selfhst-immich", "Immich", "https://immich.app/"],
+ ["Self-hosted", "selfhst-jellyfin", "Jellyfin", "https://jellyfin.org/"],
+ ["Self-hosted", "selfhst-miniflux", "Miniflux", "https://miniflux.app/"],
+ ["Self-hosted", "selfhst-navidrome", "Navidrome", "https://www.navidrome.org/"],
+ ["Self-hosted", "selfhst-nginx", "NGINX", "https://nginx.org/"],
+ ["Self-hosted", "selfhst-syncthing", "Syncthing", "https://syncthing.net/"],
+ ["Self-hosted", "selfhst-tailscale", "Tailscale", "https://tailscale.com/"],
+ ["Self-hosted", "selfhst-uptime-kuma", "Uptime Kuma", "https://github.com/louislam/uptime-kuma"]
 ], "live": [
  ["feedseek/feeds", "https://trvny.github.io/feedseek/"],
  ["tvpi/channels", "https://bartek.travny.workers.dev/tv/"],

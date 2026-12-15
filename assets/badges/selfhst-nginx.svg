@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="28" viewBox="0 0 101 28" role="img" aria-label="NGINX">
+  <title>NGINX</title>
+  <metadata>Icon by selfh.st/icons, composed into a badge. Source: https://github.com/selfhst/icons/blob/0932d7275c8f0b12a8f07fcf699b0fa6a99ab251/sizes/webp-160/nginx.webp. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/</metadata>
+  <defs>
+    <linearGradient id="b-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#375274"/><stop offset="1" stop-color="#21344d"/></linearGradient>
+    <linearGradient id="b-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <clipPath id="b-clip"><rect width="101" height="28" rx="6"/></clipPath>
+  </defs>
+  <g clip-path="url(#b-clip)">
+    <rect width="34" height="28" fill="#f8fafc"/><rect x="34" width="67" height="28" fill="url(#b-g)"/><rect x="34" width="67" height="14" fill="url(#b-shine)"/><rect x="34" width="1" height="28" fill="#21344d" fill-opacity=".5"/>
+  </g>
+  <rect x=".5" y=".5" width="100" height="27" rx="5.5" fill="none" stroke="#21344d" stroke-opacity=".55"/>
+  <svg x="8" y="5" width="18" height="18" viewBox="0 0 24 24"><image width="24" height="24" href="data:image/webp;base64,UklGRlwDAABXRUJQVlA4TE8DAAAvn8AnEIdgpm2bdPzRNrs3GgbStsn9m+yN/ATZNvUX3S1OkG1Tf8qd5AH+f4ulxZ3dabFYICjzOB0bgjgE2TavP/YHERETsES4JSQBbNs2vAIULPz/vR0apM4R/Z8AWRbYhm3zAIoScP8rbzGrOPiO6P8ERLGTnPGwTgAYfhUP/Ez5RSz8lXoP4b/UW0xiIf0OTqyl/AYW1lMvIOzl152J7enOPHAi1ZaFU6mehJM5+3Hi8OFePHA+1YlwJ9XFh3s5O3Di6uHqLNxO1SZUSNU1iSI5a3Ki0OF6LNRKVSPUS1UyiZI5q3CibLkCC5VT9wnVU3dNokH6Hid6pHyHhT6pG4Re+Z02iXbTJ3mgY+oYC11TZwidc+5zovnhPR7on9ohvCG1LPGMWjSwX11VxerzJadJrqUL8K3hNhU+ZH+BCv9mX5BrsPvgIfu2jU/5d1ziXQfPqasOPq8/ww01AOqmeoB+n8Yodc/GU74PZ0Bdsx7hvA6meQ2er7fZY1iXnIH6Geh40PHwpAMqHTAeVDxY8aDj4UkHVDqg0gHjwYoHHQ93OuBJB1QQrBEwiBJHsIKwZtBB+Mygg/Ce4QnCPQIqCNUIGITFEawgLI6gg7Bm0EF4z/AE4R4BFYTWCBiEVSOoICyOYAVhzaCD8J7hCcI9AioIrxFQQahGwCAsjmAFYc2gg/Ce4Q7CPQKeINwjoIJQjYBBWBzBCsKaQQXhPTP5w9zxuONRpWMxHSse73jc8bjjUaVjMR0rHp94vONxx6NKx+LPOAPrDou/Ql9jja23MZ/tW7yn9uv0M9/bM/TriE/2Re6R8z4+D8pXi8+WX8j9UflyrSftr4jcZa3/sH2/+hMev5Stvdbq7e+U9qrV3b5yrDH3/c6MxR6voFj/8QU4Y6fVHhW7rd4UJzr7SsehH3vijHOthqg42+pGcb6zk3Rc+bELzrjVaoGKm636FLc7a0tHgR/r4owaraKoqNOqSFGrs5p0VGuxEn5RsVUGFVV71KCo3LyPM2q3LuMX9Vs3KXp03jKiz483cEan1nFUdGudpejYeU46mv54Bmf0bR1ARe/WLkX/zh3peMKPqzjjFa0lVLyk9T/Fazr/lo4H/fgbZ7yp9QMV72olFcUCAA=="/></svg>
+  <text x="67.5" y="18.5" text-anchor="middle" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">NGINX</text>
+</svg>

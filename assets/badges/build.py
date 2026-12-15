@@ -8,9 +8,8 @@ Needs Pillow + a bold font for label widths (DejaVu Sans/Verdana; BADGE_FONT to 
 
 Style mirrors docs7.svg (hand-made, not generated). Add a badge = add a BADGES row.
 
-Ecosystem badges (twojstar, apps, bots, reviewers) are snapshots of the live
-service at bartek.travny.workers.dev/badge (source: trvny/trvny pages/functions/_shared/eco.js);
-add them there, then rerun to refresh. Live counters/status stay links, never snapshots.
+Ecosystem and selfh.st example badges are snapshots of the live hub catalogue.
+Edit their sources in trvny/trvny, deploy, then rerun. Live counters/status stay links.
 --offline: skip the live service, reuse eco.json (last snapshot manifest).
 """
 import json
@@ -102,7 +101,7 @@ EXTRA = [
 ]
 
 LIVE = "https://bartek.travny.workers.dev"
-ECO_GROUPS = ["Brand", "Apps", "Workshop", "Bots", "Reviewers", "Mistral models"]
+ECO_GROUPS = ["Brand", "Apps", "Workshop", "Bots", "Reviewers", "Mistral models", "Self-hosted"]
 ECO_LINKS = {
     'mistral-7b': 'https://docs.mistral.ai/models',
     'codestral': 'https://docs.mistral.ai/models/codestral',
@@ -141,6 +140,7 @@ DRAWING = re.compile(r"<(?:path|polygon|circle|ellipse|rect|g)\b")
 MANIFEST = HERE / "eco.json"  # last snapshot: eco rows + live rows; drives stale cleanup and --offline
 SAFE_SLUG = re.compile(r"[a-z0-9][a-z0-9-]{0,40}")
 UNSAFE_SVG = re.compile(r"<script|<foreignObject|\son\w+\s*=|(?:href\s*=|url\()\s*(?:[\"'](?!#)|(?![\"'#]))", re.I)
+EMBEDDED_WEBP = re.compile(r'\shref="data:image/webp;base64,[A-Za-z0-9+/]+={0,2}"')
 
 
 def load_font():
@@ -212,9 +212,10 @@ def fetch(path: str) -> str:
         raise SystemExit(f"{path}: {e}; rerun later or use --offline") from e
 
 
-def checked_svg(name: str, svg: str, icon: bool) -> str:
+def checked_svg(name: str, svg: str, icon: bool, *, embedded_webp: bool = False) -> str:
     """Reject non-SVG, unsafe or icon-less responses before anything is written."""
-    if not re.match(r"(?:<\?xml\s+[^?]*\?>)?\s*<svg\b", svg) or UNSAFE_SVG.search(svg):
+    checked = EMBEDDED_WEBP.sub("", svg, count=1) if embedded_webp else svg
+    if not re.match(r"(?:<\?xml\s+[^?]*\?>)?\s*<svg\b", svg) or UNSAFE_SVG.search(checked):
         raise SystemExit(f"{name}: not a clean SVG")
     if icon and svg.count("<svg") < 2:  # badge = root svg + nested icon svg
         raise SystemExit(f"{name}: snapshot without icon, retry later")
@@ -236,8 +237,10 @@ def snapshot_eco() -> tuple[list, list]:
         slug = row["slug"]
         if not SAFE_SLUG.fullmatch(slug):
             raise SystemExit(f"unsafe slug in catalogue: {slug!r}")
-        files[f"{slug}.svg"] = checked_svg(slug, fetch(row["path"]), icon=True)
-        rows.append([row["group"], slug, row["label"], ECO_LINKS.get(slug, LIVE + "/badges/")])
+        self_hosted = row["group"] == "Self-hosted"
+        files[f"{slug}.svg"] = checked_svg(slug, fetch(row["path"]), icon=True, embedded_webp=self_hosted)
+        href = row["href"] if self_hosted else ECO_LINKS.get(slug, LIVE + "/badges/")
+        rows.append([row["group"], slug, row["label"], href])
     for slug in MARKS:
         files[f"mark-{slug}.svg"] = checked_svg(f"mark-{slug}", fetch(f"/badge/mark/{slug}.svg?size=128"), icon=False)
     old = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {"eco": []}
@@ -282,7 +285,15 @@ def readme(rows, live) -> str:
     for g, slug, label, href in rows:
         if g != group:
             group = g
-            out += [f"## {g}", "", "| Badge | Markdown | HTML |", "|---|---|---|"]
+            out += [f"## {g}", ""]
+            if g == "Self-hosted":
+                out += [
+                    "Icons by [selfh.st](https://selfh.st/icons/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), composed into badges.",
+                    f"Examples from the [hub catalogue]({LIVE}/badges/). Use `/badge/selfhst/<slug>.svg` for other upstream icons.",
+                    "Maintained in trvny/trvny `pages/functions/_shared/selfhst-icons.js`; deploy the hub, then rerun `build.py`.",
+                    "",
+                ]
+            out += ["| Badge | Markdown | HTML |", "|---|---|---|"]
         md = f"[![{md_text(label)}]({RAW}/{slug}.svg)]({href})"
         html = f'<a href="{attr(href)}"><img src="{CDN}/{slug}.svg" alt="{attr(label)}" height="28"></a>'
         cell = lambda s: re.sub(r"(?<!\\)\|", r"\\|", s)  # noqa: E731 - unescaped pipes inside table code spans
