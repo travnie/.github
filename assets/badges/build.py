@@ -17,6 +17,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -224,6 +225,21 @@ def checked_svg(name: str, svg: str, icon: bool, *, embedded_webp: bool = False)
     return svg
 
 
+def catalogue_href(value: str) -> str:
+    """Keep remote catalogue links HTTPS and safe in Markdown and HTML cells."""
+    try:
+        parsed = urllib.parse.urlsplit(value) if isinstance(value, str) else None
+        valid = (
+            parsed is not None and parsed.scheme == "https" and parsed.hostname
+            and parsed.username is None and not re.search(r"[\x00-\x20\x7f\\]", value)
+        )
+    except ValueError:
+        valid = False
+    if not valid:
+        raise SystemExit(f"unsafe href in catalogue: {value!r}")
+    return urllib.parse.quote(value, safe=":/?#[]@!$&'*+,;=%")
+
+
 def snapshot_eco() -> tuple[list, list]:
     """Download ecosystem badges + marks, write only when all succeeded; return (eco rows, live rows)."""
     catalogue = json.loads(fetch("/badge/index.json"))
@@ -238,8 +254,9 @@ def snapshot_eco() -> tuple[list, list]:
         if not SAFE_SLUG.fullmatch(slug):
             raise SystemExit(f"unsafe slug in catalogue: {slug!r}")
         self_hosted = row["group"] == "Self-hosted"
+        fallback = LIVE + "/badges/"
+        href = catalogue_href(row.get("href", fallback)) if self_hosted else ECO_LINKS.get(slug, fallback)
         files[f"{slug}.svg"] = checked_svg(slug, fetch(row["path"]), icon=True, embedded_webp=self_hosted)
-        href = row["href"] if self_hosted else ECO_LINKS.get(slug, LIVE + "/badges/")
         rows.append([row["group"], slug, row["label"], href])
     for slug in MARKS:
         files[f"mark-{slug}.svg"] = checked_svg(f"mark-{slug}", fetch(f"/badge/mark/{slug}.svg?size=128"), icon=False)
