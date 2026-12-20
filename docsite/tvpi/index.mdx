@@ -31,10 +31,12 @@ TVP currently rejects most refresh attempts from non-Polish infrastructure with 
 Use the Worker combined playlist for stable endpoints:
 
 ```text
-https://tvpi.travny.workers.dev/playlist.m3u
+https://tvpi.bartek.lol/playlist.m3u
 ```
 
 The [GitHub Raw playlist](https://raw.githubusercontent.com/trvny/tvpi/main/streams/playlist.m3u) remains available as a secondary path.
+
+Since Dec 2026 relay media playlists are edge-cached for 2 s via Workers Cache (`stale-while-revalidate=4`): repeat player polls are answered at the edge, offloading the residential relay. Segments, keys, master playlists and error responses stay `no-store` at the edge. Cache-served requests still count against the daily Workers request allowance; this is relay offload, not quota savings.
 
 <Card title="Repository" icon="github" href="https://github.com/trvny/tvpi">
   Source, status notes, and the residential-runner issue.
