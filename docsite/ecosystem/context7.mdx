@@ -1,0 +1,19 @@
+---
+title: "Context7 sources"
+sidebarTitle: "Context7"
+description: "Ecosystem repositories indexed in Context7 so agents can query project docs instead of re-reading repos."
+---
+
+Since 2026-12-20 the ecosystem's own docs are indexed in [Context7](https://context7.com/). Agents should resolve the library and query docs there before re-reading a whole repository; the repo remains the source of truth when they disagree.
+
+## Indexed (9)
+
+Kanarek, twojstar, Autka, Aistee, .ai, Reactor, Reactor Public API, CoCzyDziennik, TRAVNY Hub.
+
+## Not indexed
+
+Two non-repository submissions failed parsing on 2026-12-20, with no reason given: the CoCzyDziennik `llms-full.txt` source and the Feedseek `api-catalog` OpenAPI source. Related entries (CoCzyDziennik, TRAVNY Hub, Reactor Public API) were indexed afterwards, so coverage may already overlap; Feedseek itself is not in Context7 yet — use its [Agent API](/feedseek/agent-api) (REST/MCP) instead.
+
+<Note>
+  Library IDs and snippet quality were not yet smoke-tested when this page was written. Resolve IDs live via Context7 (`resolve-library-id`, then `query-docs`) instead of hardcoding them.
+</Note>

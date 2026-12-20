@@ -216,7 +216,8 @@
             "pages": [
               "hub/index",
               "hub/radio",
-              "hub/reactor"
+              "hub/reactor",
+              "hub/coczydziennik"
             ]
           }
         ]
@@ -253,7 +254,8 @@
             "pages": [
               "ecosystem/index",
               "ecosystem/ai-core",
-              "ecosystem/agents"
+              "ecosystem/agents",
+              "ecosystem/context7"
             ]
           }
         ]
