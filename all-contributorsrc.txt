@@ -431,6 +431,75 @@
           "url": "https://github.com/trvny/trvny/pulls?q=is%3Apr+reviewed-by%3Aqodo-code-review%5Bbot%5D"
         }
       ]
+    },
+    {
+      "login": "Copilot",
+      "name": "Copilot",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1143301?v=4",
+      "profile": "https://github.com/apps/copilot-swe-agent",
+      "contributions": [
+        {
+          "type": "code",
+          "url": "https://github.com/trvny/trvny/commits?author=Copilot"
+        }
+      ]
+    },
+    {
+      "login": "szszl0",
+      "name": "szszl0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/170092044?v=4",
+      "profile": "https://github.com/szszl0",
+      "contributions": [
+        {
+          "type": "code",
+          "url": "https://github.com/trvny/trvny/commits?author=szszl0"
+        }
+      ]
+    },
+    {
+      "login": "cognition-team",
+      "name": "cognition-team",
+      "avatar_url": "https://avatars.githubusercontent.com/u/167951170?u=47a072a958fc83f514575f9e8e83ca8760d09ae7&v=4",
+      "profile": "https://github.com/cognition-team",
+      "contributions": [
+        {
+          "type": "code",
+          "url": "https://github.com/trvny/trvny/commits?author=cognition-team"
+        }
+      ]
+    },
+    {
+      "login": "gemini-code-assist",
+      "name": "gemini-code-assist",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200291788?u=a46fe72e6161d97d794c921d6fce4b915a8d3424&v=4",
+      "profile": "https://github.com/gemini-code-assist",
+      "contributions": [
+        {
+          "type": "code",
+          "url": "https://github.com/trvny/trvny/commits?author=gemini-code-assist"
+        }
+      ]
+    },
+    {
+      "login": "gemini-code-assist[bot]",
+      "name": "gemini-code-assist[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/956858?v=4",
+      "profile": "https://github.com/apps/gemini-code-assist",
+      "contributions": [
+        {
+          "type": "review",
+          "url": "https://github.com/trvny/trvny/pulls?q=is%3Apr+reviewed-by%3Agemini-code-assist%5Bbot%5D"
+        }
+      ]
+    },
+    {
+      "login": "stepsecurity-app[bot]",
+      "name": "stepsecurity-app[bot]",
+      "avatar_url": "https://avatars.githubusercontent.com/in/1053343?v=4",
+      "profile": "https://github.com/apps/stepsecurity-app",
+      "contributions": [
+        "security"
+      ]
     }
   ],
   "contributorsPerLine": 7,
