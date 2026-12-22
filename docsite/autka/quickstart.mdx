@@ -1,10 +1,10 @@
 ---
 title: "Get Started with Autka: Build from Source"
 sidebarTitle: "Quickstart"
-description: "Build Autka from source with JDK 17 and Android Studio. Run debug builds with Gradle and optionally start the local Cloudflare backend for full-stack development."
+description: "Build Autka from source with JDK 21 and Android Studio. Run debug builds with Gradle and optionally start the local Cloudflare backend for full-stack development."
 ---
 
-Get Autka running on your Android device or emulator in minutes. You need JDK 17, a recent Android Studio, and optionally Node.js if you want to run the local backend alongside the app.
+Get Autka running on your Android device or emulator in minutes. You need JDK 21, a recent Android Studio, and optionally Node.js if you want to run the local backend alongside the app.
 
 <Steps>
   <Step title="Clone the repository">
@@ -15,14 +15,14 @@ Get Autka running on your Android device or emulator in minutes. You need JDK 17
     cd Autka
     ```
   </Step>
-  <Step title="Install JDK 17">
-    Autka requires JDK 17. Verify your installation:
+  <Step title="Install JDK 21">
+    Autka requires JDK 21. Verify your installation:
 
     ```bash
     java -version
     ```
 
-    If you see a version other than 17, install JDK 17 through Android Studio (Settings/Preferences > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK) or your system package manager.
+    If you see a version other than 21, install JDK 21 through Android Studio (Settings/Preferences > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK) or your system package manager.
   </Step>
   <Step title="Open in Android Studio">
     Launch Android Studio and select **Open** to import the `Autka` project folder. Android Studio will sync Gradle and download dependencies automatically. This may take several minutes on first open.
@@ -70,7 +70,7 @@ After installation, open Autka on your device. You should see the main listings 
 ## Troubleshooting
 
 <Accordion title="Gradle sync fails with JDK version error">
-  Ensure Android Studio is using JDK 17 for the project. Go to **Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK** and select JDK 17.
+  Ensure Android Studio is using JDK 21 for the project. Go to **Settings > Build, Execution, Deployment > Build Tools > Gradle > Gradle JDK** and select JDK 21.
 </Accordion>
 
 <Accordion title="Backend not reachable from emulator">
