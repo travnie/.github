@@ -237,7 +237,7 @@
               "workshop/spacemolt",
               "workshop/loopling",
               "workshop/addons",
-              "workshop/intent-keyboard",
+              "workshop/klawa",
               "workshop/gptomek",
               "workshop/remotely-save",
               "workshop/wifi-automatic"
@@ -261,5 +261,11 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/workshop/intent-keyboard",
+      "destination": "/workshop/klawa"
+    }
+  ]
 }
