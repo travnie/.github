@@ -4,12 +4,7 @@
 
 ### [badges](assets/badges)
 
-## Map
-
-- Organization profile: [`profile/`](profile/README.md) (translations `README_pl.md`, `README_zh.md`)
-- Documentation site (Mintlify): `docsite/`
-- Workflows: `github-backup.yml` weekly repository backup to Google Cloud Storage; `migration-audit.yml` post-transfer audit, see [`docs/MIGRATION.md`](docs/MIGRATION.md)
-- Default community files: [`docs/`](docs/), `.github/ISSUE_TEMPLATE/`
+### [Mintlify](docsite/) `docsite/`
 
 ## Licenses <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/github/github-mcp-server/blob/main/pkg/octicons/icons/law-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/github/github-mcp-server/blob/main/pkg/octicons/icons/law-light.png"><img src="https://github.com/github/github-mcp-server/blob/main/pkg/octicons/icons/law-light.png" width="20" height="20" alt="law"></picture>
 
